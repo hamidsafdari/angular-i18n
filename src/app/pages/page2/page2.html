@@ -1,0 +1,6 @@
+<div>
+  <h2>{{ 'helloPage2' | transloco }}</h2>
+  <p>{{ 'population' | transloco:{ count: population | localizedNumber:translocoService.getActiveLang():'1.0-0' } }}</p>
+  <p>Raw number: {{ population | localizedNumber:translocoService.getActiveLang():'1.0-0' }}</p>
+  <a routerLink="/page1">{{ 'goToPage1' | transloco }}</a>
+</div>

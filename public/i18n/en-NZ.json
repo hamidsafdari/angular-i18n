@@ -1,0 +1,14 @@
+{
+  "language_colon": "Language:",
+  "welcome": "Welcome to Page 1 (NZ)!",
+  "currentValue": "The current value is {{value}}.",
+  "goToPage2": "Go to Page 2",
+  "helloPage2": "Kia Ora from Page 2!",
+  "population": "The population is {{count}}.",
+  "goToPage1": "Go back to Page 1",
+  "page1": "Page 1",
+  "page2": "Page 2",
+  "fullDateLabel": "Full Date",
+  "relativeTimeLabel": "Relative Time",
+  "dir": "ltr"
+}

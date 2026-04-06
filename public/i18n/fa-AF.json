@@ -1,0 +1,14 @@
+{
+  "language_colon": "زبان:",
+  "welcome": "به صفحه ۱ خوش آمدید!",
+  "currentValue": "مقدار فعلی {{value}} است.",
+  "goToPage2": "برو به صفحه ۲",
+  "helloPage2": "سلام از صفحه ۲!",
+  "population": "جمعیت {{count}} است.",
+  "goToPage1": "بازگشت به صفحه ۱",
+  "page1": "صفحه ۱",
+  "page2": "صفحه ۲",
+  "fullDateLabel": "تاریخ کامل",
+  "relativeTimeLabel": "زمان نسبی",
+  "dir": "rtl"
+}

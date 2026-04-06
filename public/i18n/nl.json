@@ -1,0 +1,14 @@
+{
+  "language_colon": "Taal:",
+  "welcome": "Welkom op pagina 1!",
+  "currentValue": "De huidige waarde is {{value}}.",
+  "goToPage2": "Ga naar pagina 2",
+  "helloPage2": "Hallo vanaf pagina 2!",
+  "population": "De populatie is {{count}}.",
+  "goToPage1": "Terug naar pagina 1",
+  "page1": "Pagina 1",
+  "page2": "Pagina 2",
+  "fullDateLabel": "Volledige Datum",
+  "relativeTimeLabel": "Relatieve Tijd",
+  "dir": "ltr"
+}

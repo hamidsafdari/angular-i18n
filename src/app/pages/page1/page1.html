@@ -1,0 +1,8 @@
+<div>
+  <h2>{{ 'welcome' | transloco }}</h2>
+  <p>{{ 'currentValue' | transloco:{value: someValue | localizedNumber:translocoService.getActiveLang():'1.2-2'} }}</p>
+  <p>{{ 'fullDateLabel' | transloco }}: {{ currentDate | localizedDate:translocoService.getActiveLang():'PPPPp' }}</p>
+  <p>{{ 'relativeTimeLabel' | transloco }}: {{ pastDate | relativeTime:translocoService.getActiveLang() }}</p>
+  <p>Raw number: {{ someValue | localizedNumber:translocoService.getActiveLang():'1.2-2' }}</p>
+  <a routerLink="/page2">{{ 'goToPage2' | transloco }}</a>
+</div>
